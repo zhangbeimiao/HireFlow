@@ -54,15 +54,15 @@ flowchart LR
 
 ## 运行截图
 
-以下图片来自本地 Docker Compose 环境的真实验收流程，使用虚构企业和候选人数据；采集与脱敏说明见 [截图说明](docs/screenshots/README.md)。
+以下截图来自当前 GitHub Pages 在线演示，使用虚构的职位和候选人数据。数据库并发冲突与 Prometheus 的本地验收截图见 [截图说明](docs/screenshots/README.md)。
 
-| 招聘工作台 | ATS 详情与审计时间线 |
+| 岗位门户 | 招聘工作台 |
 | --- | --- |
-| ![HireFlow 招聘工作台](docs/screenshots/02-workbench.jpg) | ![ATS 审计时间线](docs/screenshots/01-ats-audit-timeline.jpg) |
+| ![新版 HireFlow 岗位门户与搜索](docs/screenshots/frontend-job-portal.jpg) | ![新版招聘工作台与演示数据](docs/screenshots/frontend-workbench.jpg) |
 
-| 数据库并发冲突保护 | Prometheus 指标 |
+| ATS 详情与审计时间线 | 面试日历与通知中心 |
 | --- | --- |
-| ![排期冲突返回 409](docs/screenshots/03-scheduling-conflict.jpg) | ![Prometheus 指标](docs/screenshots/04-prometheus-metrics.jpg) |
+| ![候选人申请详情与审计时间线](docs/screenshots/frontend-ats-audit.jpg) | ![面试日历与通知中心的演示数据](docs/screenshots/frontend-calendar-notifications.jpg) |
 
 ## 快速启动
 

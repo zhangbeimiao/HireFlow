@@ -1,6 +1,19 @@
 # 截图采集说明
 
-本目录只存放脱敏后的真实运行截图。截图前请确认浏览器、终端和 Docker Desktop 中没有 Token、密码、绝对本地路径或个人邮箱。
+## 在线前端演示
+
+新版截图采集自 [HireFlow GitHub Pages](https://zhangbeimiao.github.io/HireFlow/)。页面使用虚构的职位、候选人、面试和通知数据。
+
+| 文件 | 页面内容 |
+| --- | --- |
+| [岗位门户](frontend-job-portal.jpg) | 职位搜索、行业分类和示例岗位。 |
+| [招聘工作台](frontend-workbench.jpg) | 招聘概览、职位与候选人列表。 |
+| [ATS 详情与审计时间线](frontend-ats-audit.jpg) | 候选人申请、面试轮次和示例阶段变更。 |
+| [面试日历与通知中心](frontend-calendar-notifications.jpg) | 日历中的示例排期和站内通知。 |
+
+## 本地 Docker Compose 验收
+
+下方保留历史验收截图。截图前请确认浏览器、终端和 Docker Desktop 中没有 Token、密码、绝对本地路径或个人邮箱。
 
 若新开的 PowerShell 窗口无法识别 `docker`，先执行：
 
@@ -8,13 +21,13 @@
 $env:Path += ";C:\Program Files\Docker\Docker\resources\bin"
 ```
 
-当前已采集并随仓库发布的证据：
+历史验收证据：
 
 | 文件名 | 操作 | 证明点 |
 | --- | --- | --- |
-| `01-ats-audit-timeline.jpg` | 打开申请详情 | Application 状态、版本、负责人及不可覆盖的审计时间线。 |
-| `02-workbench.jpg` | 打开招聘工作台 | 职位、候选人、申请和系统状态的真实聚合视图。 |
-| `03-scheduling-conflict.jpg` | 对已占用时段再次排期 | 数据库最终裁决返回可理解的 `409 Conflict`。 |
-| `04-prometheus-metrics.jpg` | 打开 `http://localhost:8000/metrics` | HTTP、依赖和业务指标已暴露给 Prometheus。 |
+| [申请详情](01-ats-audit-timeline.jpg) | 打开申请详情 | Application 状态、版本、负责人及审计时间线。 |
+| [招聘工作台](02-workbench.jpg) | 打开招聘工作台 | 职位、候选人、申请和系统状态的聚合视图。 |
+| [排期冲突](03-scheduling-conflict.jpg) | 对已占用时段再次排期 | 数据库最终裁决使接口返回 `409 Conflict`。 |
+| [Prometheus 指标](04-prometheus-metrics.jpg) | 打开 `http://localhost:8000/metrics` | HTTP、依赖和业务指标可供 Prometheus 采集。 |
 
-截图均来自本地 Docker Compose 真实运行，不使用生产数据。2026-11-09 已复核四张图片：未包含 Token、Cookie、密码、绝对本地路径或个人邮箱，且与当前 ATS 工作台、审计、冲突处理和指标接口一致。README 只引用实际存在的图片，避免展示失效链接；新增图片前仍需执行同样检查。
+历史截图来自本地 Docker Compose 验收，使用测试数据，已于 2026-11-09 完成脱敏复核。
